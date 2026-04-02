@@ -1,0 +1,28 @@
+/*
+
+REQUEST
+curl --location 'http://localhost:3000/api/proveedor'
+*/
+//RESPONSE
+[
+  {
+    "id": 1,
+    "nombre": "Tech Supplies",
+    "contacto": "Juan Pérez",
+    "correo": "ventas@techsupplies.com",
+    "direccion": "Zona 3, Quetzaltenango",
+    "estado": 1,
+    "createdAt": "2026-03-13T04:00:00.000Z",
+    "updatedAt": "2026-03-13T04:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "nombre": "Distribuidora Central",
+    "contacto": "María López",
+    "correo": "info@distribuidoracentral.com",
+    "direccion": "Zona 1, Guatemala",
+    "estado": 1,
+    "createdAt": "2026-03-13T04:02:00.000Z",
+    "updatedAt": "2026-03-13T04:02:00.000Z"
+  }
+]

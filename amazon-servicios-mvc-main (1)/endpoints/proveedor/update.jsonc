@@ -1,0 +1,14 @@
+/*
+REQUEST
+curl --location --request PUT 'http://localhost:3000/api/proveedor/1' \
+--header 'Content-Type: application/json' \
+--data '{
+  "contacto": "Carlos Gómez",
+  "correo": "ventas@techsupplies.com"
+}'
+*/
+
+//RESPONSE
+{
+  "message": "El proveedor fue actualizado correctamente"
+}

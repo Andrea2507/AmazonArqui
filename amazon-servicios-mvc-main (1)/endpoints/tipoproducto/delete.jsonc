@@ -1,0 +1,8 @@
+/*
+REQUEST
+curl --location --request DELETE 'http://localhost:3000/api/tipo-producto/1'
+*/
+//RESPONSE
+{
+  "message": "El tipo de producto fue eliminado correctamente"
+}

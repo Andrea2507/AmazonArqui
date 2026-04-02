@@ -1,0 +1,13 @@
+/*
+REQUEST
+curl --location 'http://localhost:3000/api/dimension/1'
+*/
+
+//RESPONSE 
+{
+  "id": 1,
+  "tamanio": "Grande",
+  "estado": 1,
+  "createdAt": "2026-03-13T03:30:00.000Z",
+  "updatedAt": "2026-03-13T03:30:00.000Z"
+}

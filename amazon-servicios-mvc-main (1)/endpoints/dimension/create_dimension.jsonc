@@ -1,0 +1,21 @@
+/*
+REQUEST 
+--curl --location 'http://localhost:3000/api/tipo-producto' \
+--header 'Content-Type: application/json' \
+data '{
+    "tipo": "Tablets"
+}'
+*/
+
+//RESPONSE
+{
+  "message": "La dimension 'Grande' fue creada correctamente",
+  "dimension": {
+    "id": 1,
+    "tamanio": "Grande",
+    "estado": 1,
+    "createdAt": "2026-03-13T03:30:00.000Z",
+    "updatedAt": "2026-03-13T03:30:00.000Z"
+  },
+  "idempotente": false
+}

@@ -1,0 +1,12 @@
+/*
+REQUEST
+curl --location --request PUT 'http://localhost:3000/api/dimension/1' \
+--header 'Content-Type: application/json' \
+--data '{
+  "tamanio": "Extra Grande"
+}'
+*/
+//RESPONSE
+{
+  "message": "La dimensión fue actualizada correctamente"
+}

@@ -1,0 +1,15 @@
+/*
+REQUEST
+curl --location 'http://localhost:3000/api/proveedor/1'
+*/
+//RESPONSE
+{
+  "id": 1,
+  "nombre": "Tech Supplies",
+  "contacto": "Juan Pérez",
+  "correo": "ventas@techsupplies.com",
+  "direccion": "Zona 3, Quetzaltenango",
+  "estado": 1,
+  "createdAt": "2026-03-13T04:00:00.000Z",
+  "updatedAt": "2026-03-13T04:00:00.000Z"
+}

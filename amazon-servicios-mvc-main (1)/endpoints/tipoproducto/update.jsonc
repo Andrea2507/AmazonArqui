@@ -1,0 +1,13 @@
+/*
+REQUEST
+curl --location --request PUT 'http://localhost:3000/api/tipo-producto/1' \
+--header 'Content-Type: application/json' \
+--data '{
+  "tipo": "Electrónicos"
+}'
+*/
+
+//RESPONSE
+{
+  "message": "El tipo de producto fue actualizado correctamente"
+}

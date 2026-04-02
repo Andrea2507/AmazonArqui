@@ -1,0 +1,24 @@
+/*
+
+REQUEST
+curl --location 'http://localhost:3000/api/producto'
+*/
+//RESPONSE
+[
+  {
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 8000,
+    "estado": 1,
+    "createdAt": "2026-03-13T03:45:00.000Z",
+    "updatedAt": "2026-03-13T03:45:00.000Z"
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse",
+    "precio": 150,
+    "estado": 1,
+    "createdAt": "2026-03-13T03:46:00.000Z",
+    "updatedAt": "2026-03-13T03:46:00.000Z"
+  }
+]

@@ -1,0 +1,22 @@
+/*
+
+REQUEST
+curl --location 'http://localhost:3000/api/tipo-producto'
+*/
+//RESPONSE
+[
+  {
+    "id": 1,
+    "tipo": "Celulares",
+    "estado": 1,
+    "createdAt": "2026-03-13T04:20:00.000Z",
+    "updatedAt": "2026-03-13T04:20:00.000Z"
+  },
+  {
+    "id": 2,
+    "tipo": "Tablets",
+    "estado": 1,
+    "createdAt": "2026-03-13T04:22:00.000Z",
+    "updatedAt": "2026-03-13T04:22:00.000Z"
+  }
+]

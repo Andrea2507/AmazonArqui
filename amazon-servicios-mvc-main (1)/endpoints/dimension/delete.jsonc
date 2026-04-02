@@ -1,0 +1,9 @@
+/*
+REQUEST
+curl --location --request DELETE 'http://localhost:3000/api/dimension/1'
+*/
+
+//RESPONSE 
+{
+  "message": "La dimensión fue eliminada correctamente"
+}

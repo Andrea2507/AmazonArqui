@@ -1,0 +1,8 @@
+/*
+REQUEST
+curl --location --request DELETE 'http://localhost:3000/api/proveedor/1'
+*/
+//RESPONSE
+{
+  "message": "El proveedor de producto fue eliminado correctamente"
+}

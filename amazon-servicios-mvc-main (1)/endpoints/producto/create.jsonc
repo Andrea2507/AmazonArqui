@@ -1,0 +1,23 @@
+/*
+REQUEST
+curl --location 'http://localhost:3000/api/producto' \
+--header 'Content-Type: application/json' \
+--data '{
+  "nombre": "Laptop",
+  "precio": 8000,
+  "estado": 1
+}'
+*/
+// RESPONSE
+{
+  "message": "El producto 'Laptop' ya existe",
+  "producto": {
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 8000,
+    "estado": 1,
+    "createdAt": "2026-03-13T03:45:00.000Z",
+    "updatedAt": "2026-03-13T03:45:00.000Z"
+  },
+  "idempotente": true
+}

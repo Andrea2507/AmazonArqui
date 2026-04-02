@@ -1,0 +1,14 @@
+/*
+REQUEST
+curl --location --request PUT 'http://localhost:3000/api/producto/1' \
+--header 'Content-Type: application/json' \
+--data '{
+  "nombre": "Laptop Gamer",
+  "precio": 9500
+}'
+*/
+
+//RESPONSE
+{
+  "message": "El producto fue actualizado correctamente"
+}

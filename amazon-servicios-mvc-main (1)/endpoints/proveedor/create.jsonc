@@ -1,0 +1,27 @@
+/*
+REQUEST
+curl --location 'http://localhost:3000/api/proveedor' \
+--header 'Content-Type: application/json' \
+--data '{
+  "nombre": "Tech Supplies",
+  "contacto": "Juan Pérez",
+  "correo": "ventas@techsupplies.com",
+  "direccion": "Zona 3, Quetzaltenango",
+  "estado": 1
+}'
+*/
+// RESPONSE
+{
+  "message": "El proveedor 'Tech Supplies' ya existe",
+  "proveedor": {
+    "id": 1,
+    "nombre": "Tech Supplies",
+    "contacto": "Juan Pérez",
+    "correo": "ventas@techsupplies.com",
+    "direccion": "Zona 3, Quetzaltenango",
+    "estado": 1,
+    "createdAt": "2026-03-13T04:00:00.000Z",
+    "updatedAt": "2026-03-13T04:00:00.000Z"
+  },
+  "idempotente": true
+}
